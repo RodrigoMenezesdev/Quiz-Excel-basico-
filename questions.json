@@ -1,0 +1,552 @@
+[
+  {
+    "id": 1,
+    "question": "Qual é o nome dado à intersecção de uma linha e uma coluna no Excel, onde os dados são inseridos?",
+    "options": [
+      { "text": "Pasta de trabalho", "isCorrect": false, "rationale": "A pasta de trabalho é o arquivo inteiro do Excel (.xlsx)." },
+      { "text": "Célula", "isCorrect": true, "rationale": "A célula é a unidade básica da planilha, formada pela intersecção de uma linha e uma coluna." },
+      { "text": "Intervalo", "isCorrect": false, "rationale": "Intervalo é um conjunto de células selecionadas." },
+      { "text": "Referência", "isCorrect": false, "rationale": "Referência é o endereço da célula (Ex: A1)." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A resposta correta é Célula." }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Como se inicia a escrita de uma fórmula no Excel?",
+    "options": [
+      { "text": "Com o sinal de soma (+).", "isCorrect": false, "rationale": "O sinal de soma inicia uma operação, mas não é a forma padrão para iniciar uma fórmula completa." },
+      { "text": "Com o sinal de igualdade (=).", "isCorrect": true, "rationale": "Toda e qualquer fórmula ou função no Excel deve começar com o sinal de igualdade (=) para que o programa a reconheça como um cálculo." },
+      { "text": "Com o sinal de asterisco (*).", "isCorrect": false, "rationale": "O asterisco é usado para multiplicação." },
+      { "text": "Com a palavra 'FÓRMULA'.", "isCorrect": false, "rationale": "Fórmulas são iniciadas com o sinal de igualdade." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A fórmula deve ser iniciada com o sinal de igualdade (=)." }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Qual é o atalho de teclado padrão usado para desfazer (Undo) a última ação no Excel?",
+    "options": [
+      { "text": "Ctrl + C", "isCorrect": false, "rationale": "Ctrl + C é para copiar." },
+      { "text": "Ctrl + Z", "isCorrect": true, "rationale": "Ctrl + Z é o atalho universal para desfazer (undo) a ação anterior." },
+      { "text": "Ctrl + R", "isCorrect": false, "rationale": "Ctrl + R pode ser usado para refazer (redo) em algumas versões ou alinhar à direita." },
+      { "text": "Ctrl + S", "isCorrect": false, "rationale": "Ctrl + S é para salvar." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O atalho correto é Ctrl + Z." }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "A referência de célula 'A1' é um exemplo de qual tipo de referência?",
+    "options": [
+      { "text": "Referência Absoluta.", "isCorrect": false, "rationale": "Referência absoluta utiliza o cifrão ($)." },
+      { "text": "Referência Mista.", "isCorrect": false, "rationale": "Referência mista utiliza o cifrão em apenas um dos componentes." },
+      { "text": "Referência Relativa.", "isCorrect": true, "rationale": "A referência relativa (A1) é a padrão e se ajusta automaticamente quando a fórmula é copiada para outras células." },
+      { "text": "Referência Circular.", "isCorrect": false, "rationale": "Referência circular ocorre quando uma fórmula faz referência a si mesma." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A referência A1, sem cifrão, é Relativa." }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Qual é a função básica no Excel usada para somar todos os valores em um intervalo de células?",
+    "options": [
+      { "text": "MÉDIA", "isCorrect": false, "rationale": "A função MÉDIA calcula a média aritmética." },
+      { "text": "CONT.VALORES", "isCorrect": false, "rationale": "A função CONT.VALORES conta células não vazias." },
+      { "text": "SOMA", "isCorrect": true, "rationale": "A função SOMA (=SOMA(intervalo)) adiciona os valores numéricos em um intervalo de células." },
+      { "text": "SE", "isCorrect": false, "rationale": "A função SE realiza um teste lógico." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função correta para somar é SOMA." }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Qual é o atalho de teclado para salvar a pasta de trabalho ativa no Excel?",
+    "options": [
+      { "text": "Ctrl + O", "isCorrect": false, "rationale": "Ctrl + O abre um arquivo existente." },
+      { "text": "Ctrl + A", "isCorrect": false, "rationale": "Ctrl + A seleciona tudo." },
+      { "text": "Ctrl + S", "isCorrect": true, "rationale": "Ctrl + S é o atalho padrão para salvar o documento." },
+      { "text": "Ctrl + P", "isCorrect": false, "rationale": "Ctrl + P abre a caixa de diálogo de impressão." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O atalho para salvar é Ctrl + S." }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "O que a referência de célula '$B$5' indica?",
+    "options": [
+      { "text": "Referência Relativa.", "isCorrect": false, "rationale": "Referência relativa não usa o cifrão ($)." },
+      { "text": "Referência Absoluta.", "isCorrect": true, "rationale": "O cifrão antes da coluna (B) e antes da linha (5) torna a referência absoluta, ou seja, ela não muda ao ser copiada." },
+      { "text": "Referência Mista de Coluna.", "isCorrect": false, "rationale": "Mista teria apenas um cifrão." },
+      { "text": "Referência 3D.", "isCorrect": false, "rationale": "Referência 3D abrange várias planilhas." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A referência com cifrão antes da coluna e da linha é Absoluta." }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Para que serve a alça de preenchimento (o pequeno quadrado no canto inferior direito de uma célula selecionada)?",
+    "options": [
+      { "text": "Apenas para formatar a cor da célula.", "isCorrect": false, "rationale": "A cor da célula é formatada no grupo 'Fonte'." },
+      { "text": "Copiar o conteúdo ou a fórmula da célula para células adjacentes, preenchendo-as rapidamente.", "isCorrect": true, "rationale": "A alça de preenchimento é usada para estender fórmulas, séries de números (Ex: 1, 2, 3...) ou copiar conteúdo para células vizinhas." },
+      { "text": "Abrir o menu de opções avançadas.", "isCorrect": false, "rationale": "O menu é aberto com o botão direito do mouse." },
+      { "text": "Inserir um gráfico rapidamente.", "isCorrect": false, "rationale": "Gráficos são inseridos na guia 'Inserir'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A alça de preenchimento serve para copiar conteúdo ou estender séries." }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Qual é a função usada para calcular a média aritmética de um conjunto de números?",
+    "options": [
+      { "text": "SOMA", "isCorrect": false, "rationale": "SOMA calcula a soma dos valores." },
+      { "text": "CONT.NÚM", "isCorrect": false, "rationale": "CONT.NÚM conta as células que contêm números." },
+      { "text": "MÉDIA", "isCorrect": true, "rationale": "A função MÉDIA calcula a soma de um intervalo de números e divide pelo total de valores, resultando na média aritmética." },
+      { "text": "SOMASE", "isCorrect": false, "rationale": "SOMASE soma valores com base em uma condição." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função correta para calcular a média é MÉDIA." }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Em qual guia do Excel você encontra a maioria das opções de formatação de células, como cor de preenchimento e bordas?",
+    "options": [
+      { "text": "Guia 'Inserir'.", "isCorrect": false, "rationale": "A guia 'Inserir' é para gráficos e tabelas." },
+      { "text": "Guia 'Dados'.", "isCorrect": false, "rationale": "A guia 'Dados' é para filtragem e ordenação." },
+      { "text": "Guia 'Página Inicial' (Home).", "isCorrect": true, "rationale": "A guia 'Página Inicial' contém os grupos 'Fonte', 'Alinhamento' e 'Número', onde estão as opções básicas de formatação de células." },
+      { "text": "Guia 'Fórmulas'.", "isCorrect": false, "rationale": "A guia 'Fórmulas' é para funções e auditoria." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A formatação de células é encontrada na guia 'Página Inicial'." }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Qual é o símbolo utilizado no Excel para representar o operador de multiplicação?",
+    "options": [
+      { "text": "#", "isCorrect": false, "rationale": "O sustenido (#) é usado em códigos de erro ou para indicar que a coluna é muito estreita." },
+      { "text": "*", "isCorrect": true, "rationale": "O asterisco (*) é o operador matemático padrão para multiplicação no Excel." },
+      { "text": "/", "isCorrect": false, "rationale": "A barra (/) é o operador de divisão." },
+      { "text": "^", "isCorrect": false, "rationale": "O acento circunflexo (^) é o operador de exponenciação." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O operador de multiplicação é o asterisco (*)." }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Para que serve a função 'MÁXIMO' (MAX) no Excel?",
+    "options": [
+      { "text": "Para contar o número de células preenchidas.", "isCorrect": false, "rationale": "A função CONT.VALORES faz isso." },
+      { "text": "Para encontrar o menor valor numérico em um intervalo de células.", "isCorrect": false, "rationale": "A função MÍNIMO (MIN) faz isso." },
+      { "text": "Para encontrar o maior valor numérico em um intervalo de células.", "isCorrect": true, "rationale": "A função MÁXIMO retorna o valor máximo dentro do conjunto de dados fornecido." },
+      { "text": "Para calcular o valor absoluto de um número.", "isCorrect": false, "rationale": "A função ABS faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função MÁXIMO retorna o maior valor." }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "O que acontece com a referência 'B1' em uma fórmula se você copiar essa fórmula da célula C1 para a célula D1?",
+    "options": [
+      { "text": "Ela permanece como 'B1'.", "isCorrect": false, "rationale": "A referência relativa se move." },
+      { "text": "Ela se torna 'C1'.", "isCorrect": true, "rationale": "Como é uma referência relativa, ela se move uma coluna para a direita, acompanhando o deslocamento da fórmula." },
+      { "text": "Ela se torna 'B2'.", "isCorrect": false, "rationale": "O deslocamento é horizontal (coluna)." },
+      { "text": "Ela se torna '$B$1'.", "isCorrect": false, "rationale": "Isso só ocorreria se fosse originalmente absoluta." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A referência relativa se move para C1." }
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Qual é o principal uso da função 'SE' (IF) no Excel?",
+    "options": [
+      { "text": "Realizar uma soma complexa.", "isCorrect": false, "rationale": "A função SOMA ou SOMASE faz isso." },
+      { "text": "Realizar um teste lógico e retornar um valor diferente para VERDADEIRO e FALSO.", "isCorrect": true, "rationale": "A função SE permite que o usuário crie uma condição. Se a condição for atendida (VERDADEIRO), ela retorna um resultado; se não (FALSO), retorna outro." },
+      { "text": "Calcular a taxa de juros composta.", "isCorrect": false, "rationale": "Funções financeiras fazem isso." },
+      { "text": "Contar quantas células estão vazias.", "isCorrect": false, "rationale": "A função CONTAR.VAZIO faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função SE realiza um teste lógico." }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Qual formato de número é adequado para exibir a razão entre dois números ou uma proporção em relação ao total?",
+    "options": [
+      { "text": "Moeda.", "isCorrect": false, "rationale": "O formato Moeda exibe valores monetários (Ex: R$)." },
+      { "text": "Geral.", "isCorrect": false, "rationale": "O formato Geral não tem formatação específica." },
+      { "text": "Porcentagem.", "isCorrect": true, "rationale": "O formato Porcentagem multiplica o valor por 100 e adiciona o símbolo de porcentagem (%)." },
+      { "text": "Data.", "isCorrect": false, "rationale": "O formato Data exibe datas." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O formato correto é Porcentagem." }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Para que serve a 'Barra de Fórmulas' no Excel?",
+    "options": [
+      { "text": "Apenas para exibir o número da linha e da coluna.", "isCorrect": false, "rationale": "O número da linha e da coluna é exibido no 'Caixa de Nome'." },
+      { "text": "Para exibir e editar o conteúdo da célula ativa (texto, valor ou fórmula).", "isCorrect": true, "rationale": "A Barra de Fórmulas mostra o conteúdo exato da célula selecionada e permite que o usuário insira ou edite fórmulas longas com mais facilidade." },
+      { "text": "Para mostrar os resultados finais de todas as planilhas.", "isCorrect": false, "rationale": "Ela mostra apenas o conteúdo da célula ativa." },
+      { "text": "Para inserir gráficos e imagens.", "isCorrect": false, "rationale": "Gráficos e imagens são inseridos na guia 'Inserir'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Barra de Fórmulas exibe e permite editar o conteúdo da célula ativa." }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Qual caractere é usado no Excel para separar os argumentos dentro de uma função (Ex: =SOMA(A1;B1))?",
+    "options": [
+      { "text": ": (Dois pontos)", "isCorrect": false, "rationale": "Dois pontos (:) é usado para indicar um intervalo contínuo (Ex: A1:A10)." },
+      { "text": "; (Ponto e vírgula)", "isCorrect": true, "rationale": "O ponto e vírgula (;) é o separador padrão de argumentos na maioria das configurações regionais de Excel em português, usado para separar parâmetros de uma função." },
+      { "text": ", (Vírgula)", "isCorrect": false, "rationale": "A vírgula (,) é usada em algumas configurações regionais (como a americana) ou como separador decimal no Brasil." },
+      { "text": "!", "isCorrect": false, "rationale": "O ponto de exclamação (!) é usado para referenciar outras planilhas." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O separador de argumentos em português é o ponto e vírgula (;)." }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Para que serve a ferramenta 'Quebra de Texto Automática' (Wrap Text) no Excel?",
+    "options": [
+      { "text": "Dividir o texto em várias colunas.", "isCorrect": false, "rationale": "A ferramenta 'Texto para Colunas' faz isso." },
+      { "text": "Ajustar automaticamente o texto longo para caber em várias linhas dentro da largura de uma célula.", "isCorrect": true, "rationale": "A Quebra de Texto Automática garante que todo o conteúdo de uma célula seja visível, aumentando a altura da linha conforme necessário." },
+      { "text": "Mesclar várias células em uma só.", "isCorrect": false, "rationale": "A ferramenta 'Mesclar e Centralizar' faz isso." },
+      { "text": "Criar bordas coloridas ao redor do texto.", "isCorrect": false, "rationale": "As bordas são formatadas no grupo 'Fonte'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Quebra de Texto Automática ajusta o texto em várias linhas dentro da célula." }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Em qual guia do Excel você deve clicar para inserir um novo 'Gráfico de Colunas'?",
+    "options": [
+      { "text": "Guia 'Página Inicial'.", "isCorrect": false, "rationale": "A guia 'Página Inicial' é para formatação de texto e números." },
+      { "text": "Guia 'Layout da Página'.", "isCorrect": false, "rationale": "A guia 'Layout da Página' é para margens e impressão." },
+      { "text": "Guia 'Inserir'.", "isCorrect": true, "rationale": "Gráficos, Tabelas Dinâmicas e Imagens são objetos que são 'inseridos' na planilha, e a guia 'Inserir' é o local para todas essas ferramentas." },
+      { "text": "Guia 'Dados'.", "isCorrect": false, "rationale": "A guia 'Dados' é para análise e gerenciamento de dados." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A inserção de gráficos é feita na guia 'Inserir'." }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Qual é a função utilizada para contar o número de células em um intervalo que contêm **números**?",
+    "options": [
+      { "text": "CONT.SE", "isCorrect": false, "rationale": "CONT.SE conta células com base em uma condição específica." },
+      { "text": "CONT.VALORES", "isCorrect": false, "rationale": "CONT.VALORES conta células que não estão vazias (incluindo texto)." },
+      { "text": "CONT.NÚM", "isCorrect": true, "rationale": "A função CONT.NÚM (COUNT) conta apenas as células que contêm valores numéricos no intervalo especificado." },
+      { "text": "SOMA", "isCorrect": false, "rationale": "SOMA soma os valores, mas não os conta." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função correta para contar apenas números é CONT.NÚM." }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "O que indica o erro '#DIV/0!' em uma célula?",
+    "options": [
+      { "text": "A célula contém um valor de texto inválido.", "isCorrect": false, "rationale": "Erro de texto inválido é geralmente #VALOR!." },
+      { "text": "A fórmula está tentando dividir um número por zero (ou por uma célula vazia/zero).", "isCorrect": true, "rationale": "O Excel exibe '#DIV/0!' quando uma operação de divisão por zero é tentada, o que é matematicamente impossível." },
+      { "text": "A referência da célula está inválida.", "isCorrect": false, "rationale": "Erro de referência é geralmente #REF!." },
+      { "text": "A coluna é muito estreita para exibir o número.", "isCorrect": false, "rationale": "Neste caso, aparece um conjunto de sustenidos (#####)." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O erro #DIV/0! indica divisão por zero." }
+    ]
+  },
+  {
+    "id": 22,
+    "question": "O que é uma 'Pasta de Trabalho' (Workbook) no Excel?",
+    "options": [
+      { "text": "Uma única célula.", "isCorrect": false, "rationale": "A célula é a unidade básica de dados." },
+      { "text": "O arquivo inteiro do Excel, que pode conter uma ou mais planilhas.", "isCorrect": true, "rationale": "A Pasta de Trabalho é o arquivo que você salva com a extensão .xlsx, sendo o container para todas as planilhas." },
+      { "text": "O conjunto de fórmulas usadas.", "isCorrect": false, "rationale": "Fórmulas são inseridas nas células." },
+      { "text": "A guia de menu 'Página Inicial'.", "isCorrect": false, "rationale": "A guia é parte da interface do programa." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Pasta de Trabalho é o arquivo que contém as planilhas." }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Qual é a função que retorna a data e a hora atuais em tempo real?",
+    "options": [
+      { "text": "DATA", "isCorrect": false, "rationale": "A função DATA retorna apenas uma data com base em ano, mês e dia." },
+      { "text": "HOJE", "isCorrect": false, "rationale": "A função HOJE retorna apenas a data atual, sem a hora." },
+      { "text": "AGORA", "isCorrect": true, "rationale": "A função AGORA () retorna a data e a hora atuais formatadas como data e hora, sendo atualizada automaticamente." },
+      { "text": "TEMPO", "isCorrect": false, "rationale": "Não é uma função padrão para data e hora atuais." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função correta para data e hora atuais é AGORA()." }
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Em qual guia do Excel você pode usar as ferramentas de 'Filtro' e 'Classificação' (Ordenar)?",
+    "options": [
+      { "text": "Guia 'Página Inicial'.", "isCorrect": false, "rationale": "A guia 'Página Inicial' tem apenas a opção básica de Classificar e Filtrar, mas o hub principal é a guia Dados." },
+      { "text": "Guia 'Fórmulas'.", "isCorrect": false, "rationale": "A guia 'Fórmulas' é para funções e auditoria." },
+      { "text": "Guia 'Dados'.", "isCorrect": true, "rationale": "A guia 'Dados' é o local principal para manipular e analisar grandes conjuntos de dados, incluindo Ordenação, Filtragem e 'Texto para Colunas'." },
+      { "text": "Guia 'Revisão'.", "isCorrect": false, "rationale": "A guia 'Revisão' é para ortografia e comentários." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "As ferramentas de Filtro e Classificação estão na guia 'Dados'." }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Para que serve o recurso 'Mesclar e Centralizar' (Merge & Center)?",
+    "options": [
+      { "text": "Alinhar o texto à esquerda da célula.", "isCorrect": false, "rationale": "O alinhamento à esquerda faz isso." },
+      { "text": "Combinar várias células selecionadas em uma única célula maior e centralizar o conteúdo.", "isCorrect": true, "rationale": "Este recurso é frequentemente usado para criar títulos que abrangem várias colunas na planilha." },
+      { "text": "Ajustar automaticamente a altura da linha.", "isCorrect": false, "rationale": "O recurso 'Quebra de Texto Automática' faz isso." },
+      { "text": "Alterar a fonte do texto.", "isCorrect": false, "rationale": "O grupo 'Fonte' faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O recurso Mesclar e Centralizar combina células e centraliza o conteúdo." }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Qual é a maneira correta de referenciar um intervalo de células de B2 até D5?",
+    "options": [
+      { "text": "B2+D5", "isCorrect": false, "rationale": "O sinal de soma (+) soma apenas duas células." },
+      { "text": "B2;D5", "isCorrect": false, "rationale": "O ponto e vírgula (;) refere-se a células não contínuas." },
+      { "text": "B2:D5", "isCorrect": true, "rationale": "Os dois pontos (:) representam um intervalo contínuo de células, incluindo B2, D5 e todas as células entre elas (B3, C2, C3, etc.)." },
+      { "text": "(B2, D5)", "isCorrect": false, "rationale": "Vírgula ou ponto e vírgula representam referências não contínuas." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O intervalo é referenciado usando dois pontos (:)." }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "O que a 'Formatação Condicional' permite que você faça no Excel?",
+    "options": [
+      { "text": "Executar um código de programação na célula.", "isCorrect": false, "rationale": "Isso é feito com o VBA (Macros)." },
+      { "text": "Alterar automaticamente a aparência de uma célula (cor, fonte) com base no seu valor ou conteúdo.", "isCorrect": true, "rationale": "A Formatação Condicional aplica regras visuais para destacar dados importantes, como valores acima da média ou os 10% melhores." },
+      { "text": "Inserir uma nova fórmula automaticamente.", "isCorrect": false, "rationale": "Fórmulas são inseridas manualmente." },
+      { "text": "Proteger a planilha com uma senha.", "isCorrect": false, "rationale": "Isso é feito na guia 'Revisão'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Formatação Condicional altera a aparência das células com base em regras." }
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Qual é a ordem correta de precedência das operações matemáticas no Excel (PEMDAS/Parentee) se não houver parênteses?",
+    "options": [
+      { "text": "Adição, Subtração, Multiplicação, Divisão.", "isCorrect": false, "rationale": "A ordem de precedência é Multiplicação/Divisão antes de Adição/Subtração." },
+      { "text": "Adição e Subtração (da esquerda para a direita), depois Multiplicação e Divisão.", "isCorrect": false, "rationale": "Multiplicação/Divisão têm precedência maior." },
+      { "text": "Multiplicação e Divisão (da esquerda para a direita), depois Adição e Subtração (da esquerda para a direita).", "isCorrect": true, "rationale": "O Excel segue a regra: Parênteses, Exponenciação, Multiplicação/Divisão, Adição/Subtração (PEMDAS/Parentee)." },
+      { "text": "Toda a operação é resolvida da esquerda para a direita, sem precedência.", "isCorrect": false, "rationale": "A precedência matemática é sempre respeitada." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "Multiplicação e Divisão têm prioridade sobre Adição e Subtração." }
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Em qual guia do Excel você encontra a ferramenta 'Tabela Dinâmica' (PivotTable)?",
+    "options": [
+      { "text": "Guia 'Dados'.", "isCorrect": false, "rationale": "A guia 'Dados' é para filtragem e análise de dados básicos." },
+      { "text": "Guia 'Fórmulas'.", "isCorrect": false, "rationale": "A guia 'Fórmulas' é para funções." },
+      { "text": "Guia 'Inserir'.", "isCorrect": true, "rationale": "A Tabela Dinâmica é um objeto analítico que você 'insere' na planilha, assim como gráficos e tabelas comuns." },
+      { "text": "Guia 'Revisão'.", "isCorrect": false, "rationale": "A guia 'Revisão' é para proteção e comentários." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Tabela Dinâmica é inserida na guia 'Inserir'." }
+    ]
+  },
+  {
+    "id": 30,
+    "question": "O que a função 'MÍNIMO' (MIN) retorna?",
+    "options": [
+      { "text": "A média dos valores.", "isCorrect": false, "rationale": "A função MÉDIA faz isso." },
+      { "text": "O valor mais alto no intervalo.", "isCorrect": false, "rationale": "A função MÁXIMO (MAX) faz isso." },
+      { "text": "O valor mais baixo (mínimo) em um intervalo de células.", "isCorrect": true, "rationale": "A função MÍNIMO é usada para determinar o menor valor numérico dentro de um conjunto de dados." },
+      { "text": "A soma dos valores.", "isCorrect": false, "rationale": "A função SOMA faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função MÍNIMO retorna o menor valor." }
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Qual é a principal função do recurso 'AutoSoma'?",
+    "options": [
+      { "text": "Copiar o formato de uma célula para outra.", "isCorrect": false, "rationale": "O Pincel de Formatação faz isso." },
+      { "text": "Inserir automaticamente a função SOMA para somar um intervalo de células adjacentes.", "isCorrect": true, "rationale": "O AutoSoma é um atalho que detecta o intervalo de números mais próximo e insere a fórmula '=SOMA()' em uma única etapa." },
+      { "text": "Calcular a média de um conjunto de dados.", "isCorrect": false, "rationale": "O AutoSoma pode inserir a função MÉDIA, mas sua principal função é a SOMA." },
+      { "text": "Mesclar e centralizar títulos.", "isCorrect": false, "rationale": "O botão 'Mesclar e Centralizar' faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O AutoSoma insere a função SOMA automaticamente." }
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Como você transforma a referência relativa 'A1' em uma referência absoluta '$A$1' rapidamente no Excel?",
+    "options": [
+      { "text": "Pressionando a tecla Enter.", "isCorrect": false, "rationale": "A tecla Enter apenas confirma a edição." },
+      { "text": "Pressionando a tecla F4 durante a edição da fórmula.", "isCorrect": true, "rationale": "A tecla F4 (ou Fn + F4 em notebooks) alterna entre as referências relativas, absolutas e mistas durante a edição da fórmula na barra de fórmulas." },
+      { "text": "Pressionando Ctrl + Shift.", "isCorrect": false, "rationale": "Ctrl + Shift são modificadores de atalho." },
+      { "text": "Digitando a palavra 'ABSOLUTA'.", "isCorrect": false, "rationale": "Não há comando de texto para isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O atalho correto para alternar referências é F4." }
+    ]
+  },
+  {
+    "id": 33,
+    "question": "O que indica o erro '#NOME?' no Excel?",
+    "options": [
+      { "text": "Um número está muito grande.", "isCorrect": false, "rationale": "Número muito grande é geralmente #VALOR! ou apenas 'E'." },
+      { "text": "A fórmula faz referência a uma célula que foi excluída.", "isCorrect": false, "rationale": "Isso resultaria no erro #REF!." },
+      { "text": "O Excel não reconhece um nome de função, intervalo ou nome definido (provavelmente por erro de digitação).", "isCorrect": true, "rationale": "O erro '#NOME?' ocorre quando o Excel encontra um nome de função (Ex: =SOM) ou um nome de intervalo que não existe ou está incorretamente escrito." },
+      { "text": "Houve uma divisão por zero.", "isCorrect": false, "rationale": "Isso resultaria no erro #DIV/0!." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O erro #NOME? indica um nome de função ou intervalo não reconhecido." }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Qual é a função que arredonda um número para um número especificado de casas decimais?",
+    "options": [
+      { "text": "SOMA", "isCorrect": false, "rationale": "SOMA soma valores." },
+      { "text": "INT", "isCorrect": false, "rationale": "INT retorna apenas a parte inteira (trunca)." },
+      { "text": "ARRED", "isCorrect": true, "rationale": "A função ARRED (ROUND) arredonda um número para cima ou para baixo para o número de dígitos desejado." },
+      { "text": "MÉDIA", "isCorrect": false, "rationale": "MÉDIA calcula a média." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função correta para arredondar é ARRED." }
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Em qual grupo da guia 'Página Inicial' você encontra o 'Pincel de Formatação'?",
+    "options": [
+      { "text": "Grupo 'Alinhamento'.", "isCorrect": false, "rationale": "O grupo 'Alinhamento' lida com posição e mesclagem." },
+      { "text": "Grupo 'Número'.", "isCorrect": false, "rationale": "O grupo 'Número' lida com formatos como Moeda e Porcentagem." },
+      { "text": "Grupo 'Área de Transferência'.", "isCorrect": true, "rationale": "O Pincel de Formatação (que copia o formato) está localizado no grupo 'Área de Transferência', juntamente com Copiar, Colar e Recortar." },
+      { "text": "Grupo 'Estilos'.", "isCorrect": false, "rationale": "O grupo 'Estilos' lida com a Formatação Condicional." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O Pincel de Formatação está no grupo 'Área de Transferência'." }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "O que a função 'PROCV' (VLOOKUP) faz?",
+    "options": [
+      { "text": "Procura o valor máximo em um intervalo.", "isCorrect": false, "rationale": "A função MÁXIMO faz isso." },
+      { "text": "Procura um valor em uma coluna e retorna um valor correspondente em outra coluna da mesma linha.", "isCorrect": true, "rationale": "A função PROCV ('Procura Vertical') é essencial para buscar dados em tabelas com base em um critério específico." },
+      { "text": "Conta quantas células estão vazias.", "isCorrect": false, "rationale": "A função CONTAR.VAZIO faz isso." },
+      { "text": "Calcula a taxa de juros composta.", "isCorrect": false, "rationale": "Funções financeiras fazem isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função PROCV busca um valor em uma coluna para retornar um valor relacionado." }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Qual é a finalidade principal das 'Planilhas' (Sheets) em uma Pasta de Trabalho?",
+    "options": [
+      { "text": "Armazenar o arquivo com a extensão .xlsx.", "isCorrect": false, "rationale": "Isso é a Pasta de Trabalho." },
+      { "text": "Organizar dados relacionados ou diferentes cálculos em seções separadas, dentro do mesmo arquivo.", "isCorrect": true, "rationale": "As planilhas (geralmente nomeadas Plan1, Plan2, etc.) permitem segmentar e gerenciar grandes volumes de dados de forma organizada no mesmo arquivo." },
+      { "text": "Executar a revisão ortográfica.", "isCorrect": false, "rationale": "A revisão é feita na guia 'Revisão'." },
+      { "text": "Criar gráficos 3D.", "isCorrect": false, "rationale": "Gráficos são inseridos na guia 'Inserir'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "As planilhas organizam os dados em seções separadas." }
+    ]
+  },
+  {
+    "id": 38,
+    "question": "O que a função 'CONT.SE' (COUNTIF) permite que você faça?",
+    "options": [
+      { "text": "Somar valores que atendem a uma condição.", "isCorrect": false, "rationale": "A função SOMASE faz isso." },
+      { "text": "Contar o número de células em um intervalo que satisfazem um critério específico.", "isCorrect": true, "rationale": "CONT.SE é usada para contagem condicional (Ex: contar quantos alunos tiraram nota acima de 7)." },
+      { "text": "Calcular o desvio padrão.", "isCorrect": false, "rationale": "A função DESVPAD faz isso." },
+      { "text": "Encontrar a célula mais à direita de um intervalo.", "isCorrect": false, "rationale": "Não é uma função de localização." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função CONT.SE conta células com base em um critério." }
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Qual atalho de teclado você usa para abrir a caixa de diálogo 'Formatar Células'?",
+    "options": [
+      { "text": "Ctrl + F", "isCorrect": false, "rationale": "Ctrl + F abre a caixa 'Localizar'." },
+      { "text": "Ctrl + B", "isCorrect": false, "rationale": "Ctrl + B aplica negrito (Bold)." },
+      { "text": "Ctrl + 1", "isCorrect": true, "rationale": "Ctrl + 1 é o atalho rápido para abrir a janela 'Formatar Células', que contém todas as opções de formatação (número, alinhamento, fonte, borda, preenchimento)." },
+      { "text": "Ctrl + Z", "isCorrect": false, "rationale": "Ctrl + Z desfaz a última ação." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O atalho para Formatar Células é Ctrl + 1." }
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Ao criar um gráfico no Excel, a informação na horizontal (eixo X) representa o quê?",
+    "options": [
+      { "text": "Os valores (variável dependente).", "isCorrect": false, "rationale": "Os valores são representados no eixo Y (vertical)." },
+      { "text": "A legenda do gráfico.", "isCorrect": false, "rationale": "A legenda identifica as séries de dados." },
+      { "text": "As categorias ou rótulos (variável independente).", "isCorrect": true, "rationale": "O eixo X (horizontal) geralmente exibe as categorias, como meses, nomes de produtos ou anos." },
+      { "text": "O título do gráfico.", "isCorrect": false, "rationale": "O título fica na parte superior do gráfico." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O eixo X representa as categorias ou rótulos." }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "O que a função 'SOMA.SE' (SUMIF) faz?",
+    "options": [
+      { "text": "Conta células com base em uma condição.", "isCorrect": false, "rationale": "A função CONT.SE faz isso." },
+      { "text": "Soma todos os valores em um intervalo, independentemente de qualquer condição.", "isCorrect": false, "rationale": "A função SOMA faz isso." },
+      { "text": "Soma apenas os valores em um intervalo que atendem a um critério específico (condição).", "isCorrect": true, "rationale": "SOMA.SE é usada para somar seletivamente, como 'somar as vendas apenas do vendedor X'." },
+      { "text": "Retorna o maior valor em um intervalo.", "isCorrect": false, "rationale": "A função MÁXIMO faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função SOMA.SE soma valores condicionalmente." }
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Qual é o atalho de teclado para copiar (Copy) o conteúdo de uma célula no Excel?",
+    "options": [
+      { "text": "Ctrl + V", "isCorrect": false, "rationale": "Ctrl + V cola o conteúdo." },
+      { "text": "Ctrl + X", "isCorrect": false, "rationale": "Ctrl + X recorta o conteúdo." },
+      { "text": "Ctrl + C", "isCorrect": true, "rationale": "Ctrl + C é o atalho padrão para copiar o conteúdo ou a formatação de uma célula ou intervalo." },
+      { "text": "Ctrl + Z", "isCorrect": false, "rationale": "Ctrl + Z desfaz a última ação." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O atalho para copiar é Ctrl + C." }
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Se você tem a fórmula '=B2+C2' na célula D2 e a arrasta para a célula D3, qual será a nova fórmula em D3?",
+    "options": [
+      { "text": "=B2+C2", "isCorrect": false, "rationale": "As referências relativas mudam quando arrastadas." },
+      { "text": "=B3+C3", "isCorrect": true, "rationale": "Como B2 e C2 são referências relativas, o Excel as ajusta uma linha para baixo quando a fórmula é copiada para a linha seguinte." },
+      { "text": "=$B$2+$C$2", "isCorrect": false, "rationale": "Isso só ocorreria se fossem referências absolutas." },
+      { "text": "=C2+D2", "isCorrect": false, "rationale": "O deslocamento é vertical, não horizontal." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A nova fórmula será =B3+C3." }
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Em termos de impressão, o que o recurso 'Quebra de Página' (Page Break) no Excel permite?",
+    "options": [
+      { "text": "Garantir que a planilha inteira caiba em uma única página.", "isCorrect": false, "rationale": "Isso é feito pela opção 'Ajustar Planilha em uma Página'." },
+      { "text": "Forçar o início de uma nova página de impressão em um local específico da planilha.", "isCorrect": true, "rationale": "As Quebras de Página manuais garantem que o conteúdo seja impresso de forma organizada e previsível, sem dividir tabelas no meio." },
+      { "text": "Alterar a cor do fundo da planilha.", "isCorrect": false, "rationale": "O fundo é alterado em 'Preenchimento' ou 'Layout da Página'." },
+      { "text": "Salvar a planilha como PDF.", "isCorrect": false, "rationale": "Isso é feito em 'Arquivo' -> 'Salvar Como' ou 'Exportar'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Quebra de Página força o início de uma nova página de impressão." }
+    ]
+  },
+  {
+    "id": 45,
+    "question": "O que a função 'HOJE' (TODAY) retorna?",
+    "options": [
+      { "text": "A data e a hora atuais.", "isCorrect": false, "rationale": "A função AGORA() faz isso." },
+      { "text": "O valor de zero.", "isCorrect": false, "rationale": "A função NULO faz isso." },
+      { "text": "A data atual do sistema, formatada como uma data.", "isCorrect": true, "rationale": "A função HOJE() retorna a data atual e é útil para calcular idades ou diferenças de tempo em relação ao dia de hoje." },
+      { "text": "O dia da semana atual.", "isCorrect": false, "rationale": "A função DIA.DA.SEMANA faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A função HOJE() retorna apenas a data atual." }
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Qual tipo de gráfico é ideal para mostrar a participação percentual de partes de um total?",
+    "options": [
+      { "text": "Gráfico de colunas.", "isCorrect": false, "rationale": "Gráfico de colunas é ideal para comparação entre categorias." },
+      { "text": "Gráfico de linhas.", "isCorrect": false, "rationale": "Gráfico de linhas é ideal para séries temporais e tendências." },
+      { "text": "Gráfico de pizza (ou Rosca).", "isCorrect": true, "rationale": "O Gráfico de Pizza representa as partes (fatias) que compõem 100% de um todo, sendo ideal para participação percentual." },
+      { "text": "Gráfico de dispersão.", "isCorrect": false, "rationale": "Gráfico de dispersão mostra a relação entre duas variáveis numéricas." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O Gráfico de Pizza é o mais adequado para participação percentual." }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Para que serve a 'Validação de Dados' no Excel?",
+    "options": [
+      { "text": "Verificar se o arquivo está livre de vírus.", "isCorrect": false, "rationale": "O software antivírus faz isso." },
+      { "text": "Restringir ou limitar o tipo de dados que pode ser inserido em uma célula (Ex: apenas números inteiros, apenas itens de uma lista).", "isCorrect": true, "rationale": "A Validação de Dados é essencial para evitar erros de entrada de dados e garantir a consistência das informações na planilha." },
+      { "text": "Colorir células vazias automaticamente.", "isCorrect": false, "rationale": "A Formatação Condicional faz isso." },
+      { "text": "Calcular o valor presente líquido (VPL).", "isCorrect": false, "rationale": "A função VPL faz isso." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A Validação de Dados restringe o tipo de entrada em uma célula." }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "O que a referência 'A:A' significa no Excel?",
+    "options": [
+      { "text": "Um intervalo da célula A até a célula A.", "isCorrect": false, "rationale": "A1:A1 seria uma única célula." },
+      { "text": "Uma referência à coluna inteira A.", "isCorrect": true, "rationale": "Ao especificar a coluna de A até A, o Excel referencia todas as células da coluna A, do início ao fim." },
+      { "text": "Uma referência à linha inteira 1.", "isCorrect": false, "rationale": "Uma linha inteira é referenciada como 1:1." },
+      { "text": "Uma referência absoluta.", "isCorrect": false, "rationale": "Uma referência absoluta usa o cifrão ($)." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "A:A refere-se à coluna A inteira." }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Para que serve a 'Congelar Painéis' (Freeze Panes)?",
+    "options": [
+      { "text": "Tornar a planilha somente leitura (não editável).", "isCorrect": false, "rationale": "Isso é feito na guia 'Revisão'." },
+      { "text": "Manter linhas e/ou colunas visíveis enquanto você rola o restante da planilha, facilitando a visualização de cabeçalhos.", "isCorrect": true, "rationale": "Congelar Painéis é essencial em planilhas grandes para que os títulos das colunas ou das linhas permaneçam visíveis ao rolar para baixo ou para o lado." },
+      { "text": "Imprimir a planilha em um novo documento.", "isCorrect": false, "rationale": "A impressão é feita na guia 'Arquivo'." },
+      { "text": "Proteger a planilha com uma senha.", "isCorrect": false, "rationale": "Isso é feito na guia 'Revisão'." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "Congelar Painéis mantém linhas/colunas visíveis durante a rolagem." }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "O que indica o erro '#####' em uma célula?",
+    "options": [
+      { "text": "Houve uma divisão por zero.", "isCorrect": false, "rationale": "Divisão por zero é #DIV/0!." },
+      { "text": "A fórmula faz referência a uma célula inexistente.", "isCorrect": false, "rationale": "Referência inexistente é #REF!." },
+      { "text": "O resultado do cálculo é um número negativo.", "isCorrect": false, "rationale": "Números negativos são exibidos normalmente." },
+      { "text": "A coluna é muito estreita para exibir todo o número ou data formatada.", "isCorrect": true, "rationale": "O Excel usa '#####' para alertar o usuário de que o conteúdo numérico ou de data formatada da célula não cabe na largura atual da coluna." },
+      { "text": "Nenhuma das alternativas.", "isCorrect": false, "rationale": "O erro '#####' indica que a coluna precisa ser mais larga." }
+    ]
+  }
+]
